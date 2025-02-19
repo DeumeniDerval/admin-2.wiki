@@ -8,6 +8,7 @@ Date de réalisation : 19/02/2025
 ### 1.1. Hello World 
 
 Pouvez-vous expliquer avec vos mots ce qui s'est passé suite à l'exécution de cette commande? 
+![image](https://github.com/user-attachments/assets/7c4f72d1-febd-4da0-8296-ae02cabbd0ef)
 
 ### 1.2.  Observer un container
 
