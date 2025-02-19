@@ -16,7 +16,7 @@ Date de réalisation : 19/02/2025
 ![image](https://github.com/user-attachments/assets/7c4f72d1-febd-4da0-8296-ae02cabbd0ef)
 
 ### 1.2.  Observer un container
-
+apres avoir exécuté la commande `docker container ls -a` on peut voir les détails du container  
 - **Identifiant du container** : `0aca120adcd6`
 - **Nom du container** : `thirsty_lamport`
 - **État du container** : `Exited (0) 47 seconds ago` (le container a terminé son exécution avec succès)
