@@ -7,19 +7,30 @@ Date de réalisation : 19/02/2025
 
 ### 1.1. Hello World 
 
-Pouvez-vous expliquer avec vos mots ce qui s'est passé suite à l'exécution de cette commande? 
+> Pouvez-vous expliquer avec vos mots ce qui s'est passé suite à l'exécution de cette commande? 
+
+1. Docker a tenté de trouver l'image `hello-world:latest` en local, mais ne l'a pas trouvée.
+2. Il a alors téléchargé l'image `hello-world` depuis **Docker Hub** (mentionné à l'étape 1.1).
+3. Ensuite, Docker a créé un **container** à partir de cette image.
+4. Ce container a exécuté un programme qui affiche un message de confirmation, puis il s'est arrêté immédiatement après son exécution
 ![image](https://github.com/user-attachments/assets/7c4f72d1-febd-4da0-8296-ae02cabbd0ef)
 
 ### 1.2.  Observer un container
 
+- **Identifiant du container** : `0aca120adcd6`
+- **Nom du container** : `thirsty_lamport`
+- **État du container** : `Exited (0) 47 seconds ago` (le container a terminé son exécution avec succès)
+- **Nom de l’image utilisée** : `hello-world`
+- **Provenance de l’image** : **Docker Hub**, comme mentionné dans le point `1.1`.
+- **Commande exécutée par le container** : `"/hello"`
 
-Retrouvez les informations suivantes sur le container lancé précédemment : 
-1. Quel est son identifiant ? 
-2. Quel est son nom ? 
-3. Quel est son état ? 
-4. Quel est le nom de son image?  Avez-vous vu au point 1.1. d''où cette image provenait?  
-5. Quelle commande le container a-t-il exécuté? 
-6. Si vous avez installer Docker Desktop, pouvez-vous retrouver ces mêmes informations dans l'interface graphique? 
+### Peut-on retrouver ces informations dans Docker Desktop ?
+Oui, si Docker Desktop est installé, vous pouvez retrouver ces informations dans l'interface graphique :
+
+1. **Ouvrir Docker Desktop**.
+2. **Aller dans l’onglet "Containers"** : Vous verrez la liste des containers créés.
+3. **Chercher "hello-world"** : Vous y verrez son **ID**, **nom**, **statut ("Exited")**, et l’image utilisée.
+4. **Aller dans l’onglet "Images"** : Vous verrez `hello-world` comme une image disponible en local. 
 
 ### 1.3. Les images 
 
