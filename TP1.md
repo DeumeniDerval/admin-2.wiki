@@ -35,6 +35,14 @@ Oui, si Docker Desktop est installé, vous pouvez retrouver ces informations dan
 ### 1.3. Les images 
 
 1. Quelles informations voyez-vous?  Quel est le lien avec ce que vous avez observé auparavant? 
+![image](https://github.com/user-attachments/assets/ceaf2359-113a-41ee-96ed-dbfdfb831398)
+
+La Commande docker run ´hello-world´
+
+Cette commande exécute un conteneur basé sur l'image hello-world.
+Si l'image n'est pas déjà présente sur le système, Docker la télécharge depuis Docker Hub.
+Le conteneur affiche ensuite un message de bienvenue et s’arrête immédiatement.
+
 2. Comparez l'output de cette commande avec la vue correspondante de l'interface graphique.  
 3. Essayez de trouver la commande qui vous permettra de supprimer cette image.  C'est une bonne idée de ne pas conserver les images non utilisées sur votre système de fichiers : même avec la mutualisation de couches, elles prennent de l'espace sur le disque! 
 
