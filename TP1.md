@@ -1,6 +1,5 @@
 
-Noms des auteurs : DEUMENI DERVALD
-Date de réalisation : 19/02/2025
+Noms des auteurs : DEUMENI TCHAMENI DERVAL
 
 
 ## 1. Premier container
@@ -152,7 +151,24 @@ On peut voir que l'image a bien été créé
 
 Documentez ici la réalisation des exercices, via des explications et des snapshots. 
 ### 4.1. Démarrer un serveur Web Apache
+Je démarre le container **container_apache** avec l'imaage apache en mappant son port 80 au port 80 du PC
 
+![image](https://github.com/user-attachments/assets/3ba925e4-d54f-4c05-8e0c-db481a5ab481)
+
+On peut voir ici qu'il a bien été crée 
+
+![image](https://github.com/user-attachments/assets/76c3d3ed-6b04-4baa-977b-1910613e08f3)
+
+je crée un répertoire `site_2` pour l'autre site
+
+![image](https://github.com/user-attachments/assets/1f2c931a-a678-4ba2-aa49-c56658aa1879)
+
+Je crée le deuxième index.html avec la commande nano je mets un code html pour le 2eme site et j'afficher son contenu avec la commande **cat**
+
+![image](https://github.com/user-attachments/assets/2eb0cbde-368b-4eaf-9a49-0aa6e091fd25)
+
+
+![image](https://github.com/user-attachments/assets/c4ae2a80-ddef-4ac5-97f8-7a2cb5bfa957)
 
 ### 4.2. Lancer un résolveur Bind dans un container Docker
 
