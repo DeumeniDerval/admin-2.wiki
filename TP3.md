@@ -75,6 +75,21 @@ Installation de Fail2ban
 
 ![image](https://github.com/user-attachments/assets/30ca6967-54f5-4e5a-b7a4-d185fc2fe0cb)
 
+En suite il faut modifier le fichier de configuration de Fail2ban `jail.conf` on commence par faire une copie du fichier qui va être modifier en l'appelant `jail.local` pour qu'en cas de mise à jour les modifications ne sont pas perdues.
+
+![image](https://github.com/user-attachments/assets/b0fbf7f0-235a-4bb7-bb18-a47ec0d8bf30)
+
+Dans le fichier de configuration jail.local on va rajouter le paramètre `enable` qui active la surveillance du service SSH par Fail2ban 
+
+![image](https://github.com/user-attachments/assets/5f243f96-ebf8-40d6-8a2a-023045620c52)
+
+maintenant on applique les modifications en redémarrant le service 
+
+![image](https://github.com/user-attachments/assets/0d983162-35c0-4d1c-8c34-fbca373d2816)
+
+
+
+
 
 
 ## 2. Mise en place de l'authentification SSH par clé
