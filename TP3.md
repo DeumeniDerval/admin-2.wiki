@@ -102,7 +102,7 @@ On va utilisez la commande `ssh-keygen` pour créer une paire de clés basé sur
 
 on pet voir que la clé privée est enregistrée dans ce répertoire `/home/debian/.ssh/id_ed25519` et la clé publique ici ` /home/debian/.ssh/id_ed25519.pub`
 
-avec la commande `cat` on peut voir la clé privée 
+avec la commande `cat` on peut voir la clé public
 ![image](https://github.com/user-attachments/assets/18cfe7c4-a22b-4a85-b824-9043b18bdf59)
 
 J'applique la clé privée au serveur ce qui permet au serveur de reconnaitre la clé lors de la connexion sur le serveur 
@@ -120,19 +120,66 @@ Et maintenant le log dit qu'on peut désormais essayer de se connecté avec la c
 on peut voir que le mot de passe de l'utilisateur n'est plus demandé mais plustôt le mot de passe de la clé
 ![image](https://github.com/user-attachments/assets/245e02bf-5c12-44de-bff4-bb8472e38ad5)
 
-ici je me suis connecté a l'utilisateur `derval` j'ai crée lors du tp1 avec ma clé ssh.
-j'ai commencé par copié la clé cet utilisateur 
+Maintenant je dois copié la clé en local pour pouvoir me connecter depuis le shell. pour cela j'utilise la commande `scp` pour copié la clé sur en local.
 
-![image](https://github.com/user-attachments/assets/c388e9da-e1d6-4f69-8d9c-bd4adf519283)
+![image](https://github.com/user-attachments/assets/f38d6a48-b60f-41fa-a961-54c551b608fb)
 
-et par la suite je m'y suis connecté en entrant le passphrase de la clé
+après je vérifie qu'elle a bien été copiée avec la commande `ls`
 
-![image](https://github.com/user-attachments/assets/dc3f8bae-3ad9-4cf1-a431-9d6fa65bc967)
+![image](https://github.com/user-attachments/assets/383c2b46-74e7-4e1a-be41-241ee5989593)
+
+Apres l'avoir copié en local je dois la sécurité parce qu'une clé privée ne doit pas être accessible à tout le monde. pour cela je vais restreindre les permission avec la commande `icacls` 
+
+cette commande supprime l'héritage des permissions du dossier et applique uniquement les permissions spécifiées manuellement et accorde le full contrôle à l'utilisateur **derva**
+
+![image](https://github.com/user-attachments/assets/b3cf6ac1-eb06-40c8-aa0a-787bed32d663)
+
+Maintenant je peux me connecter sans utiliser le mot de passe mais plutôt le passphrase for key que j'ai à la création de clé
+
+![image](https://github.com/user-attachments/assets/11fccced-7a68-4a7a-a69f-24fa046c8d16)
+
+
 
 
 
 Indiquez si cette étape est mise en place, et documentez vos commandes.  
 ## 3.  Prise en main du VPS
+
+Test sur le container ¨hello-world¨ avec la commande `docker run`
+
+![image](https://github.com/user-attachments/assets/a044a8a5-555d-4772-8fac-0718b0c2928c)
+Déploiement de la page web statique vers un container Docker:
+
+je commence par crée un répertoire **mon-website** et a l'intérieure je crée un fichier index.html
+
+![image](https://github.com/user-attachments/assets/154e4695-de21-48c8-884e-04692392c335)
+
+j'ai édité le fichier index.html comme suit 
+
+![image](https://github.com/user-attachments/assets/cf9b35fc-81d8-4cef-aadc-b1c1e9047da6)
+
+Maintenant je vais créer une image sur base d'un Dockerfile dans le même répertoire que le fichier index.html pour lancer un container basé sur cette image après.Pour ca je dois crée un fichier dockerfiles avec la commande nano et l'éditer.
+
+![image](https://github.com/user-attachments/assets/eb8aa779-f12c-43b4-9c60-c430ec50336f)
+
+les intructions que j'ai mis dans le dockerfiles sont les suivante : 
+
+Télécharge et utilise la dernière version de l’image officielle de Nginx (FROM).
+
+Copie le fichier index.html dans le répertoire où Nginx sert les pages web (COPY).
+
+![image](https://github.com/user-attachments/assets/b52a8807-6915-4e52-b6ac-bc7450c266cc)
+
+Maintenat je dois construire l'image avec la commande `Docker build .` en précisant le nom de l'image et pour ca je dois être dans le répertoire ~/mon-website
+
+![image](https://github.com/user-attachments/assets/a138d851-d380-4627-8c78-29805202b34b)
+
+Maintenant je vais lancer un container en le mappant sur le port 80 et basé sur **mon-image**
+
+![image](https://github.com/user-attachments/assets/dc7c9eb6-f22d-4043-ab01-787fda1869f2)
+
+
+ 
 
 Indiquez sur quel VPS un site web a été déployé. 
 
