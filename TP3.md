@@ -156,7 +156,8 @@ je commence par crée un répertoire **mon-website** et a l'intérieure je crée
 
 j'ai édité le fichier index.html comme suit 
 
-![image](https://github.com/user-attachments/assets/cf9b35fc-81d8-4cef-aadc-b1c1e9047da6)
+![image](https://github.com/user-attachments/assets/8b7f807c-77d4-41ab-befe-de69a46f2b00)
+
 
 Maintenant je vais créer une image sur base d'un Dockerfile dans le même répertoire que le fichier index.html pour lancer un container basé sur cette image après.Pour ca je dois crée un fichier dockerfiles avec la commande nano et l'éditer.
 
@@ -178,8 +179,29 @@ Maintenant je vais lancer un container en le mappant sur le port 80 et basé sur
 
 ![image](https://github.com/user-attachments/assets/dc7c9eb6-f22d-4043-ab01-787fda1869f2)
 
-
+On voit que la page htlm ne s'affiche pas comme prévu
  
+![image](https://github.com/user-attachments/assets/25844bd7-03e8-4020-a98d-e324fc607abf)
+
+On peut voir au niveau des permissions que seul l'utilisateur root a accès au fichier index.html
+
+le fichier a été ajouté avec l’utilisateur root car docker copie les fichiers en tant que root par défaut
+
+![image](https://github.com/user-attachments/assets/d5d72f15-0c8f-4e50-b254-4d48cd26a110)
+
+avec la commande `chmod` je vais changer les permissions du fichier 
+
+![image](https://github.com/user-attachments/assets/8ef5c230-cb74-4cab-bf27-eb25178cde5b)
+
+après je relance mon container 
+
+![image](https://github.com/user-attachments/assets/dc9829c4-0874-4ff8-a926-f57f612f05fe)
+
+après on peut voir que le fichier html s'affiche bien dans chrome
+
+![image](https://github.com/user-attachments/assets/e641e872-ee23-4b89-bc6d-0b99d18db5db)
+
 
 Indiquez sur quel VPS un site web a été déployé. 
 
+http://54.36.183.214
