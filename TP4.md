@@ -22,8 +22,14 @@ Quelle structure allez-vous donner au repository et au wiki ?
 **Méthode de configuration**
 
 Quelle procédure de gestion des configurations votre groupe a-t'il choisi ? 
-### Nom de domaine 
 
+fichier de sauvegarde des copies des configs
+
+![image](https://github.com/user-attachments/assets/2ab9c7b4-da0c-48c3-bd5a-b5ac0c15f4f6)
+
+
+### Nom de domaine 
+L1-5.ephec-ti.be
 / 
 ## 1.2. Mise en place du serveur autoritaire
 
