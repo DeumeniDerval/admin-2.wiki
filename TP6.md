@@ -172,8 +172,7 @@ Le certificat pour le domaine (www.l1-5.ephec-ti.be)
 
 Le certificat intermédiaire (chaîne de confiance jusqu'à l’autorité racine ISRG Root X1)
 
-5. Emplacement des fichiers générés par Certbot
-Les fichiers de certificat et de clé privée sont stockés dans :
+5. Les fichiers de certificat et de clé privée sont stockés dans :
 
 ```
 /etc/letsencrypt/live/www.l1-5.ephec-ti.be/
