@@ -44,15 +44,15 @@ On observe que la requete a été transmise au serveur DNS de google, puisque on
 Dans les options générales de bind :
 
 - Interdiction de la récursion et de la mise en cache :  
-	allow-query-cache { none; };
-	recursion no;
+	`allow-query-cache { none; };`
+	`recursion no;`
 - Requêtes acceptées depuis tout l’Internet (nous souhaitons définir une zone publique) :
-	allow-query { any; };
+	`allow-query { any; };`
 
 Dans les options de la zone :
 
 - Définition du serveur en tant que maître de la zone :
-	type master;
+	`type master;`
 
 
 On interdit la récursion pour plusieurs raisons :
@@ -80,39 +80,39 @@ Elle est utile pour :
 
 named.conf :
 
-options {
-  directory "/var/cache/bind";
-  version "not currently available";
-  allow-query { any; };
-  allow-query-cache { none; };
-  recursion no;
-};
+`options {`
+  `directory "/var/cache/bind";`
+  `version "not currently available";`
+  `allow-query { any; };`
+  `allow-query-cache { none; };`
+  `recursion no;`
+`};`
 
-zone "l1-5.ephec-ti.be." {
-  type master;
-  file "/etc/bind/l1-5.zone";
-  allow-transfer {
-    none;
-  };
-};
+`zone "l1-5.ephec-ti.be." {`
+  `type master;`
+  `file "/etc/bind/l1-5.zone";`
+  `allow-transfer {`
+    `none;`
+  `};`
+`};`
 
 
 Fichier de zone (l1-5.zone) :
 
-$ORIGIN l1-5.ephec-ti.be.
-$TTL 3600
+`$ORIGIN l1-5.ephec-ti.be.`
+`$TTL 3600`
 
-@ IN SOA ns.l1-5.ephec-ti.be. admin.l1-5.ephec-ti.be. (
-        2025052301  ; Augmente le numéro de série (YYYYMMDDXX)
-        14400       ; Rafraîchissement
-        3600        ; Tentatives en cas d'échec
-        2419200     ; Expiration
-        86400       ; TTL minimum
-)
+`@ IN SOA ns.l1-5.ephec-ti.be. admin.l1-5.ephec-ti.be. (`
+        `2025052301  ; Augmente le numéro de série (YYYYMMDDXX)`
+        `14400       ; Rafraîchissement`
+        `3600        ; Tentatives en cas d'échec`
+        `2419200     ; Expiration`
+        `86400       ; TTL minimum`
+`)`
 
-@ IN NS ns.l1-5.ephec-ti.be.
-ns.l1-5.ephec-ti.be. IN A 54.36.181.37
-www.l1-5.ephec-ti.be. IN A 54.36.181.37
+`@ IN NS ns.l1-5.ephec-ti.be.`
+`ns.l1-5.ephec-ti.be. IN A 54.36.181.37`
+`www.l1-5.ephec-ti.be. IN A 54.36.181.37`
 
 
 Bilan de la validation :
@@ -134,8 +134,8 @@ On rajoute l'option -g dans la commande de lancement du conteneur pour que les l
 ## 1.2.3. Construction d'une image pour votre serveur autoritaire
 
 On utilise comme Dockerfile :
-FROM internetsystemsconsortium/bind9:9.18
-CMD ["-c", "/etc/bind/named.conf", "-g"]
+`FROM internetsystemsconsortium/bind9:9.18`
+`CMD ["-c", "/etc/bind/named.conf", "-g"]`
 
 Il s'agit simplement de l'image de base dans laquelle on injecte une commande qui pointe bind vers le fichier de configuration, et qui active le flag -g dans le but décrit précédemment. Les fichiers de configuration et de zone sont rendu disponible au conteneur dans le docker-compose afin de pouvoir les modifier sans re-build l'image.
  
@@ -146,8 +146,8 @@ L'image ainsi crée est validée avec les mêmes test que précédemment.
 
 On transmet les deux RRs suivants à la zone parent :
 
-l1-5.ephec-ti.be. IN NS ns.l1-5.ephec-ti.be. 
-ns.l1-5.ephec-ti.be. IN A 54.36.181.37
+`l1-5.ephec-ti.be. IN NS ns.l1-5.ephec-ti.be. `
+`ns.l1-5.ephec-ti.be. IN A 54.36.181.37`
 
 
 On vérifie avec les commandes dig et ping :
@@ -211,8 +211,8 @@ Il faudrait un minimum de 2 serveurs DNS, donc en déployer un sur un deuxième 
 
 
 On rajoute ces deux lignes dans la partie zone du named.conf :
-  inline-signing yes;
-  dnssec-policy default;
+  `inline-signing yes;`
+  `dnssec-policy default;`
 
 
 ![Capture d_écran 2025-05-23 231137](https://github.com/user-attachments/assets/ca106420-32bf-4224-a924-254b710b1388)
@@ -237,7 +237,7 @@ Il nous faut un RR DS à mettre dans la zone parent.
 Dans le dossier /var/cache/bind, on exécute la commande "dnssec-dsfromkey -2 Kl1-5.ephec-ti.be.+013+43528.key"
 
 On obtient ceci :
-l1-5.ephec-ti.be. IN DS 43528 13 2 160B704F23112C88C14ED1E6DB6B98F01B159B8D7895ED731FB7D4040ADB03DA
+`l1-5.ephec-ti.be. IN DS 43528 13 2 160B704F23112C88C14ED1E6DB6B98F01B159B8D7895ED731FB7D4040ADB03DA`
 
 ## 2.3. Tester la sécurisation d'une zone DNS
 
@@ -251,4 +251,4 @@ l1-5.ephec-ti.be. IN DS 43528 13 2 160B704F23112C88C14ED1E6DB6B98F01B159B8D7895E
 
 On rajoute simplement cette ligne dans la partie options du named.conf :
 
-dnssec-validation auto;
+`dnssec-validation auto;`
