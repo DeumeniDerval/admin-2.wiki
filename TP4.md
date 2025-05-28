@@ -26,7 +26,9 @@ On stockera les fichiers de configurations en local, qu'on montera dans le conte
 
 ### Nom de domaine 
 
-/ 
+
+l1-5.ephec-ti.be
+
 ## 1.2. Mise en place du serveur autoritaire
 
 ### 1.2.1 Premier test du container
