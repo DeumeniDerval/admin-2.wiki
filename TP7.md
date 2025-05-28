@@ -13,7 +13,7 @@ On commence par choisir un FQDN pour notre serveur mail : mail.l1-5.ephec-ti.be.
 mail.l1-5.ephec-ti.be. IN A 54.36.181.37
 ```
 
-Ainsi qu'un RR PTR :
+Ainsi qu'un RR PTR en zone parent :
 
 ```
 37.181.36.54.in-addr.arpa. IN PTR mail.l1-5.ephec-ti.be.
