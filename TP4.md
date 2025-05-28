@@ -237,11 +237,13 @@ On rajoute ces deux lignes dans la partie zone du named.conf :
 On observe que des fichiers on été crées :
 
 Dans /etc/bind:
+
 	- l1-5.zone.jbk
 	- l1-5.zone.signed
 	- l1-5.zone.signed.jnl
 
 Dans /var/cache/bind :
+
 	- Kl1-5.ephec-ti.be.+013+43528.key
 	- Kl1-5.ephec-ti.be.+013+43528.private
 	- Kl1-5.ephec-ti.be.+013+43528.state
