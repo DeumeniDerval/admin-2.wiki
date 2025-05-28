@@ -239,10 +239,9 @@ On rajoute ces deux lignes dans la partie zone du named.conf :
   dnssec-policy default;
 ```  
   
-  
-![Capture d_écran 2025-05-23 231137](https://github.com/user-attachments/assets/ca106420-32bf-4224-a924-254b710b1388)
-
 On observe que des fichiers on été crées :
+
+![Capture d_écran 2025-05-23 231137](https://github.com/user-attachments/assets/ca106420-32bf-4224-a924-254b710b1388)
 
 Dans /etc/bind:
 
