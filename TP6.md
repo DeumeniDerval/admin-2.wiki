@@ -127,7 +127,7 @@ On voit qu'il a lui même modifié la configuration de nginx :
 
 On remarque qu'il a recrée la même redirection, et qu'il a remplacé le certificat par celui qu'il a créé.
 
-Examinons maintenant les logs dans le fichier ```/var/log/letsencrypt/letsencrypt.log```. Nous cherchons :
+Examinons maintenant les logs dans le fichier ```/var/log/letsencrypt/letsencrypt.log```. Nous cherchons :  
 	- Les trois challenges ACME proposés par let's encrypt, et le token utilisé.  
 	- La configuration nginx temporaire utilisée par certbot pour répondre au challenge.  
 	- L'URL où se trouve le token sur votre serveur nginx.  
