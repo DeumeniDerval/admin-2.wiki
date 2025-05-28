@@ -251,7 +251,10 @@ Le reste était déjà là auparavant.
 ## 2.2. Validation de la clé publique via la zone parente
 
 Il nous faut un RR DS à mettre dans la zone parent.
-Dans le dossier /var/cache/bind, on exécute la commande "dnssec-dsfromkey -2 Kl1-5.ephec-ti.be.+013+43528.key"
+Dans le dossier /var/cache/bind, on exécute la commande :
+```
+dnssec-dsfromkey -2 Kl1-5.ephec-ti.be.+013+43528.key
+```
 
 On obtient ceci :
 ```
