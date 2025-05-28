@@ -127,6 +127,7 @@ www.l1-5.ephec-ti.be. IN A 54.36.181.37
   
   
 Bilan de la validation :
+
 ![Capture d_écran 2025-05-23 192958](https://github.com/user-attachments/assets/4f6c1d5e-1550-4a7e-8111-3e1c6b70a910)
 
 On observe que la récursion est bien désactivée puisqu'on n'a plus de réponse
