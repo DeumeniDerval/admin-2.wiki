@@ -43,9 +43,11 @@ On observe que la requete a été transmise au serveur DNS de google, puisque on
 
 Dans les options générales de bind :
 
-- Interdiction de la récursion et de la mise en cache :  
-	`allow-query-cache { none; };`
-	`recursion no;`
+- Interdiction de la récursion et de la mise en cache :
+```
+	allow-query-cache { none; };
+	recursion no;
+```
 - Requêtes acceptées depuis tout l’Internet (nous souhaitons définir une zone publique) :
 	`allow-query { any; };`
 
