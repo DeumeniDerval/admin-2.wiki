@@ -2,11 +2,6 @@
 
 Noms des auteurs : Jérémie MUCHEMBLED
 
-# Introduction
-
-# Environnement de travail et organisation
-
-Documentez brièvement la répartition de vos services sur les différents VPS, et notamment le service mail.  
  
 # 1.  Mise en place du service mail
 
