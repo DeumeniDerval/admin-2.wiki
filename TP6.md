@@ -62,7 +62,7 @@ On peut également faire un backup manuellement :
 sudo docker exec db mariadb-dump --all-databases -uroot -ppassword > ./db/backup/backup.sql
 ```
 
-Le fichier créé par cette contient toutes les données de MariaDB.  
+Le fichier créé par cette commande contient toutes les données de MariaDB.  
 
 ## 3.4. Logs de la DB
 
