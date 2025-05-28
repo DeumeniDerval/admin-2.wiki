@@ -35,6 +35,7 @@ l1-5.ephec-ti.be
  
 
 ![Capture d_écran 2025-05-22 103258](https://github.com/user-attachments/assets/c12f39f4-13a2-4774-9ceb-61afb8d37fc3)
+
 On observe que la requete a été transmise au serveur DNS de google, puisque on obtient leur adresse IP, que nous ne possédions pas.
 
 ### 1.2.2. Configuration du mode autoritaire 
@@ -117,10 +118,12 @@ www.l1-5.ephec-ti.be. IN A 54.36.181.37
 Bilan de la validation :
 
 ![Capture d_écran 2025-05-23 192958](https://github.com/user-attachments/assets/4f6c1d5e-1550-4a7e-8111-3e1c6b70a910)
+
 On observe que la récursion est bien désactivée puisqu'on n'a plus de réponse
 
 ![Capture d_écran 2025-05-23 194235](https://github.com/user-attachments/assets/95078179-d35f-414a-990a-cd8f8c4f7e55)
 ![Capture d_écran 2025-05-23 193015](https://github.com/user-attachments/assets/f3bfcb71-d9a1-4bbd-b24e-a539e461539b)
+
 On en deduit que le DNS est fonctionnel puisque le port 53 est en écoute et qu'on a une réponse contenant l'adresse IP du VPS
 
 
@@ -213,6 +216,7 @@ On rajoute ces deux lignes dans la partie zone du named.conf :
 
 
 ![Capture d_écran 2025-05-23 231137](https://github.com/user-attachments/assets/ca106420-32bf-4224-a924-254b710b1388)
+
 On observe que des fichiers on été crées :
 
 Dans /etc/bind:
