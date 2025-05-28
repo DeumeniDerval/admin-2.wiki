@@ -139,6 +139,7 @@ On en deduit que le DNS est fonctionnel puisque le port 53 est en écoute et qu'
 
 
 On rajoute l'option -g dans la commande de lancement du conteneur pour que les logs sont accessibles : 
+
 ![Capture d_écran 2025-05-23 194432](https://github.com/user-attachments/assets/551ff371-6d5f-4687-b1e5-b4fe466d0321)
 
 
@@ -166,12 +167,14 @@ ns.l1-5.ephec-ti.be. IN A 54.36.181.37
 
 
 On vérifie avec les commandes dig et ping :
+
 ![Capture d_écran 2025-05-23 224336](https://github.com/user-attachments/assets/c2bb38c6-6472-4826-9902-fad31cd0bd32)
 
 ## 1.4. Validation du serveur autoritaire
 
 
 On valide notre zone avec ZoneMaster :
+
 ![Capture d_écran 2025-05-23 224959](https://github.com/user-attachments/assets/b5765900-5f82-44f1-b6e1-182c8eb0f692)
 
 
