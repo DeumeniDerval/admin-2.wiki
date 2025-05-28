@@ -196,6 +196,12 @@ Syntaxe : Contrôle que les enregistrements DNS sont rédigés correctement et c
 Zone : Analyse globale de la configuration de la zone pour détecter d’éventuelles erreurs ou incohérences.  
   
   
+  
+  
+  
+  
+  
+  
 A propos des avertissements :
 
 Connectivité :
