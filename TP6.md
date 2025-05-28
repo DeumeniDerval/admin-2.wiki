@@ -93,7 +93,7 @@ On observe le fichier de signature :
 
 En affichant les données, on voit bien que le certificat a été signé par nous-même :
 
-![Capture d'écran 2025-05-27 222721](https://github.com/user-attachments/assets/a283074e-d704-4db5-9318-3d9a11c763c0)
+![Capture d'écran 2025-05-27 221407](https://github.com/user-attachments/assets/170785a9-5791-4f55-90c4-6315ec966919)
 
 ### 4.1.2. Configuration de Nginx en HTTPS pour le virtualhost ```www```
 
