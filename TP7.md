@@ -54,7 +54,7 @@ A ce stade, le serveur est prêt et on peut se connecter sur un client mail :
 
 ![Capture d_écran 2025-05-18 053154](https://github.com/user-attachments/assets/a8e09d89-c97b-490a-9b24-50c3ec574059)
 
-Puisque les serveur n'est pour l'instant pas authentifié, les fournisseurs majeurs comme Google nous refusent la réception de mails :
+Puisque le serveur n'est pour l'instant pas authentifié, les fournisseurs majeurs comme Google nous refusent la réception de mails :
 
 ![Capture d’écran (538)](https://github.com/user-attachments/assets/37d1d2bf-88ad-4842-b6ac-e169308aea5d)
 
