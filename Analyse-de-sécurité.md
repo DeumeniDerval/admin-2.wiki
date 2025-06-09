@@ -7,7 +7,7 @@
 ## 1. Identification des biens
 
 1. Notre VPS. Nous voulons en protéger l'accès, ainsi que la disponibilité qui sont cruciaux car il est responsable de :
-2. Notre infrastructure, principalement composée des services exécutés par docker, dont la disponibilité et la fiabilité dépend grandement de celles du VPS. Cette infrastructure repose sur :
+2. Notre infrastructure, principalement composée des services exécutés par docker (DNS, Nginx, PHP, MariaDB, Mail), dont la disponibilité et la fiabilité dépend grandement de celles du VPS. Cette infrastructure repose sur :
 3. Nos données, hébergées sur notre VPS. Par exemple :
   - Les fichiers HTML servis par nginx
   - Les données contenues dans la base de données
