@@ -17,7 +17,8 @@
 
 ## Schema d'infrastucure
 
-![schema_reseau](https://github.com/user-attachments/assets/8dddc67d-abec-4d6e-bef5-8fb8b5f5f5fb)
+![schema_reseau (1)](https://github.com/user-attachments/assets/58169db1-e637-4f46-a475-d9b8c4f9e6aa)
+
 
 
 ---
