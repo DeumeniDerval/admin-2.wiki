@@ -15,6 +15,10 @@
   - Les RRs DNS
   - Les clés privées, notamment pour le certificat de zone, la chaine de confiance DNS ainsi que l'identification SSH. Ce type de données est particulièrement sensible car la sécurité et l'intégrité de toute notre infrastructure en dépend.
 
+##Schema d'infrastucure
+
+![schema_reseau](https://github.com/user-attachments/assets/8dddc67d-abec-4d6e-bef5-8fb8b5f5f5fb)
+
 
 ---
 
