@@ -16,7 +16,24 @@
 
 ## Schema d'infrastucure
 
-![schema_reseau (1)](https://github.com/user-attachments/assets/58169db1-e637-4f46-a475-d9b8c4f9e6aa)
+![image](https://github.com/user-attachments/assets/29a41e9c-a04c-47ba-8394-b8fb7c3b092c)
+
+Le VPS est relié à Internet, son adresse IP est 54.36.181.37.  
+ipTables est configuré pour servir de pare-feu afin de protéger le VPS d'attaques potentielles.  
+<br>
+Le service SSH est configuré avec un port secret, pour prévenir des attaques par force brute.  
+<br>
+La connexion de l'infrastructure est gérée par Docker.  
+Les conteneurs mail et DNS sont chacun sur un subnet. Le port 53 du DNS et les ports 465 et 993 du mail sont publiés afin de pouvoir être accessibles depuis l'extérieur du VPS.  
+Le service web est segmenté en deux subnets : dmz pour le trafic entre nginx et PHP, et db_net entre PHP et la DB.  
+Ceci permet une isolation entre le serveur web, accessible depuis l'extérieur puisque ses ports 80 et 443 sont publiés, et la base de données dont le port 3306 n'est pas publié et accessible seulement depuis le subnet (tout comme le port 9000 du conteneur PHP).  
+Cette isolation est une mesure de sécurité afin de protéger les données de la BDD.  
+<br>
+Enfin, la zone DNS est configurée pour publier plusieurs Host :  
+- ns, pour le serveur DNS  
+- mail, pour le serveur mail  
+- www et blog, gérés par nginx  
+Tout ces Host partagent l'adresse du VPS.
 
 ---
 
