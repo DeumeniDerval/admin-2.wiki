@@ -33,6 +33,7 @@ Enfin, la zone DNS est configurée pour publier plusieurs Host :
 - ns, pour le serveur DNS  
 - mail, pour le serveur mail  
 - www et blog, gérés par nginx  
+
 Tout ces Host partagent l'adresse du VPS.
 
 ---
