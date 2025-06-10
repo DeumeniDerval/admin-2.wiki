@@ -16,7 +16,7 @@
 
 ## Schema d'infrastucure
 
-![image](https://github.com/user-attachments/assets/29a41e9c-a04c-47ba-8394-b8fb7c3b092c)
+![image](https://github.com/user-attachments/assets/d40a2dd8-2d1e-43d9-8174-d15acc608a6b)
 
 Le VPS est relié à Internet, son adresse IP est 54.36.181.37.  
 ipTables est configuré pour servir de pare-feu afin de protéger le VPS d'attaques potentielles.  
