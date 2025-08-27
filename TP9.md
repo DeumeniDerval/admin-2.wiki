@@ -124,7 +124,8 @@ Le gain de performance est presque infini, on passe de 15s à même pas un dixi�
 
 # 3. CDN
 
-La mise en place nécessite la création d'un RR CNAME qui allias un sous domaine de notre site, et qui le redirige vers le domaine du CDN ou seront stockées les données. Ceci a généralement pour effet d'améliorer les performances, puisque le CDN est optimisé pour le stockage et la distribution de contenu volumineux.
+Je n'ai pas pu implémenter le service de CDN, car l'inscription à celui-ci nécessitait l'entrée de coordonnées bancaires.
+Sa mise en place nécessite la création d'un RR CNAME qui allias un sous domaine de notre site, et qui le redirige vers le domaine du CDN ou seront stockées les données. Ceci a généralement pour effet d'améliorer les performances, puisque le CDN est optimisé pour le stockage et la distribution de contenu volumineux.
 # 4. Database
 
 Citer et expliquer sur votre Wiki une solution pour améliorer les performances au niveau d'une DB? (une brève description et la présentation de l'un ou l'autre avantage, inconvenient, particularité, ... sont suffisants)
