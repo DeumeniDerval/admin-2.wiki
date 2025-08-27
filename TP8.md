@@ -40,7 +40,7 @@ On constate avec `docker swarm info`.
 ## Réponses aux questions
 
 - Comment changer le type d'un node?  
-Avec docker node promote pour passer un node worker en manager, et demote pour passer un node manager en worker
+Avec `docker node promote` pour passer un node worker en manager, et `demote` pour passer un node manager en worker.
 
 - Quelles commandes `docker node` sont disponibles, et lesquelles pourraient vous être utiles ? 
  En plus des commandes promote, demote et ls, s'ajoute celles-ci :
