@@ -104,7 +104,7 @@ On rajoute un service à la stack :
 ```
 
 Puis, on l'implémente dans le code de l'api. Par exemple, ici, sur l'Endpoint products/last qui est un de ceux qui prenait le plus de temps.  
-``
+```
 @app.route('/api/products/last', methods=['GET'])
 def get_last_product():
     last_product = redis_db.get("last")             #On recherche les données dans le cache.
@@ -112,7 +112,7 @@ def get_last_product():
         last_product = woody.get_last_product()     #On se résout à faire le calcul # note: it's a very slow db query (not anymore !)
         redis_db.setex("last",60,last_product)      #Puis on stocke le résultat pour de future utilisation.
     return f'db: {datetime.now()} - {last_product}'
-``
+```
 - Documentez les mesures de performances obtenues après cette modification.  
 Avant :
 
