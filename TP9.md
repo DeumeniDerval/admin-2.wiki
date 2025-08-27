@@ -6,6 +6,7 @@
 ## Découverte du service Web 
 
 - Expliquez sur votre Wiki pourquoi l'utilisation de la directive `build`ne convient pas dans le contexte Docker Swarm.  
+
 La directive `build` n'est plus valide, puisqu'elle s'appuie sur un Dockerfile, qui lui meme peut s'appuyer sur d'autres fichiers locaux, qui ne sont pas garantis d'être présents sur toues les nodes.
 
 - Documentez sur votre Wiki les flux de données présents, en vous basant sur un schéma commenté.  
