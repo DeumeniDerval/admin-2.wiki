@@ -92,7 +92,7 @@ On ne remarque aucune différence de temps de chargment avec 2 replicas sur le r
 
 - Documentez la mise en place du service Redis
 On rajoute un service à la stack :  
-``
+```
   redis:
     image: redis
     deploy:
@@ -101,7 +101,7 @@ On rajoute un service à la stack :
       default:
         aliases:
           - redis
-``
+```
 
 Puis, on l'implémente dans le code de l'api. Par exemple, ici, sur l'Endpoint products/last qui est un de ceux qui prenait le plus de temps.  
 ``
