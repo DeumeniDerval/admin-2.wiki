@@ -42,12 +42,12 @@ On constate avec `docker swarm info`.
 - Comment changer le type d'un node?  
 Avec `docker node promote` pour passer un node worker en manager, et `demote` pour passer un node manager en worker.
 
-- Quelles commandes `docker node` sont disponibles, et lesquelles pourraient vous être utiles ? 
- En plus des commandes promote, demote et ls, s'ajoute celles-ci :
-  - inspect, qui fournit des informations sur un node
-  - ps, qui liste les taches tournant sur un node
-  - rm, qui enleve un node du swarm
-  - update, qui met à jour les paramètres d'un node
+- Quelles commandes `docker node` sont disponibles, et lesquelles pourraient vous être utiles ?  
+ En plus des commandes `promote`, `demote` et `ls`, s'ajoute celles-ci :
+  - `inspect`, qui fournit des informations sur un node
+  - `ps`, qui liste les taches tournant sur un node
+  - `rm`, qui enleve un node du swarm
+  - `update`, qui met à jour les paramètres d'un node
 
 - Après avoir lancé pour la première fois votre service, sur quels nodes ce service est-il exécuté?  Comment avez-vous obtenu la réponse ?
  Sur autant de node qu'il faut pour atteindre les deux replicas, deux en l'occurrence. La commande `docker service ps` permet de le savoir.
