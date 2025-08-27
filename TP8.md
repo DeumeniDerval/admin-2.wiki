@@ -49,14 +49,14 @@ Avec `docker node promote` pour passer un node worker en manager, et `demote` po
   - `rm`, qui enleve un node du swarm
   - `update`, qui met à jour les paramètres d'un node
 
-- Après avoir lancé pour la première fois votre service, sur quels nodes ce service est-il exécuté?  Comment avez-vous obtenu la réponse ?
+- Après avoir lancé pour la première fois votre service, sur quels nodes ce service est-il exécuté?  Comment avez-vous obtenu la réponse ?  
  Sur autant de node qu'il faut pour atteindre les deux replicas, deux en l'occurrence. La commande `docker service ps` permet de le savoir.
 <img width="854" height="71" alt="Capture d'écran 2025-08-27 091225" src="https://github.com/user-attachments/assets/89d39a36-8828-4c49-8598-8543ee310683" />
 
-- Le service a été lancé sur un port spécifique.  Sur quel(s) VPS ce port est-il ouvert ? 
+- Le service a été lancé sur un port spécifique.  Sur quel(s) VPS ce port est-il ouvert ?  
  Sur les deux VPS
 
-- Que se passe-t'il si vous stoppez un node ?  Et si vous aviez 'scalé' votre service à un seul replica et que vous stoppez le node sur lequel il tourne ?
+- Que se passe-t'il si vous stoppez un node ?  Et si vous aviez 'scalé' votre service à un seul replica et que vous stoppez le node sur lequel il tourne ?  
  Le service se lance sur un autre node pour compenser. Si il y avait une seule réplique, il y aura une certaine période d'indisponibilité le temps qu'un autre node démarre le service.
 
 # 3. DNS Round robin
