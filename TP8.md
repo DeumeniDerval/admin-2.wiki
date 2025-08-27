@@ -37,6 +37,10 @@ On constate avec `docker swarm info`.
 
 <img width="283" height="408" alt="Capture d'écran 2025-05-29 192031" src="https://github.com/user-attachments/assets/4efee09e-a7e0-4778-8d55-afa2472cd3e3" />
 
+Enfin, on démarre le service avec `docker service create --name web -p 8080:80 --replicas 2 jeremis78/nginx:1.0`. On obtient des détails avec la commande `docker service inspect --pretty`
+
+<img width="1678" height="501" alt="Capture d'écran 2025-05-29 204825_" src="https://github.com/user-attachments/assets/48bd3a58-464d-44fe-81b4-d1f5c8576019" />
+
 ## Réponses aux questions
 
 - Comment changer le type d'un node?  
