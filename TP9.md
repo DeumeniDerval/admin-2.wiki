@@ -122,11 +122,11 @@ def get_last_product():
 - Documentez les mesures de performances obtenues après cette modification.  
 Avant :
 
-<img width="1519" height="272" alt="Capture d'écran 2025-08-27 113621" src="https://github.com/user-attachments/assets/1fd1e6b5-ab04-4a68-af9d-5075e36b8d19" />
+<img width="1519" alt="Capture d'écran 2025-08-27 113621" src="https://github.com/user-attachments/assets/1fd1e6b5-ab04-4a68-af9d-5075e36b8d19" />
 
 Après :
 
-<img width="1513" height="269" alt="Capture d'écran 2025-08-27 113641" src="https://github.com/user-attachments/assets/79cdca80-6ea3-4603-b40f-901ad8981105" />
+<img width="1513" alt="Capture d'écran 2025-08-27 113641" src="https://github.com/user-attachments/assets/79cdca80-6ea3-4603-b40f-901ad8981105" />
 
 - Analysez ces mesures : Est-ce que cette cache améliore les performances ? de combien ?  
 Le gain de performance est presque infini, on passe de 15s à même pas un dixième de seconde.
