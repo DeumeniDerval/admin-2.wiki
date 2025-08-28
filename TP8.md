@@ -39,7 +39,7 @@ On constate avec `docker swarm info`.
 
 Enfin, on démarre le service avec `docker service create --name web -p 8080:80 --replicas 2 jeremis78/nginx:1.0`. On obtient des détails avec la commande `docker service inspect --pretty`
 
-<img width="1678" height="501" alt="Capture d'écran 2025-05-29 204825_" src="https://github.com/user-attachments/assets/48bd3a58-464d-44fe-81b4-d1f5c8576019" />
+<img width="1678" alt="Capture d'écran 2025-05-29 204825_" src="https://github.com/user-attachments/assets/48bd3a58-464d-44fe-81b4-d1f5c8576019" />
 
 ## Réponses aux questions
 
