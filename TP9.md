@@ -74,7 +74,7 @@ services:
 - Documentez vos observation et analyses des limitations, en détaillant les performances chiffrées observées.  
 Grace à la commande `time wget -r`, on remarque que le chargement de l'HTML est très rapide, mais que la grosse image de 5mo prend beaucoup plus de temps. Les requêtes à la base de données sont également très longues
 
-<img width="1514" alt="Capture d'écran 2025-08-27 105317" src="https://github.com/user-attachments/assets/45482cb4-862d-4d0a-81b3-aee65959ba00" />
+<img height="595" alt="Capture d'écran 2025-08-27 105317" src="https://github.com/user-attachments/assets/45482cb4-862d-4d0a-81b3-aee65959ba00" />
 
 On peut trouver plusieurs limites à ce type d'infrastructure :  
 - Base de données comme point unique de défaillance : la BDD n'a qu'une seule replica, si elle tombe plus rien ne marche  
