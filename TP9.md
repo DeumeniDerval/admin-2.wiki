@@ -74,7 +74,7 @@ services:
 - Documentez vos observation et analyses des limitations, en détaillant les performances chiffrées observées.  
 Grace à la commande `time wget -r`, on remarque que le chargement de l'HTML est très rapide, mais que la grosse image de 5mo prend beaucoup plus de temps. Les requêtes à la base de données sont également très longues
 
-<img height="595" alt="Capture d'écran 2025-08-27 105317" src="https://github.com/user-attachments/assets/45482cb4-862d-4d0a-81b3-aee65959ba00" />
+<img width="1514" alt="Capture d'écran 2025-08-27 105317" src="https://github.com/user-attachments/assets/45482cb4-862d-4d0a-81b3-aee65959ba00" />
 
 On peut trouver plusieurs limites à ce type d'infrastructure :  
 - Base de données comme point unique de défaillance : la BDD n'a qu'une seule replica, si elle tombe plus rien ne marche  
@@ -86,7 +86,7 @@ Solution : Héberger un registry privé
 #### Questions 
 >1. Est-ce que l'augmentation du nombre de replicas résout les problèmes ? Répondez en comparant les premiers chiffres de performance observés avec des mesures effectuées après la modification.  Pour chacune des trois limitations, commentez les éventuelles améliorations en étant critiques (les limitations artificielles ne sont peut-être pas représentatives de la réalité).  
 
-<img width="1514" height="595" alt="Capture d'écran 2025-08-27 105317" src="https://github.com/user-attachments/assets/1086b19d-1853-46d6-9b2f-087f21ff9623" />
+<img width="1514" alt="Capture d'écran 2025-08-27 105317" src="https://github.com/user-attachments/assets/1086b19d-1853-46d6-9b2f-087f21ff9623" />
 
 On ne remarque aucune différence de temps de chargment avec 2 replicas sur le reverse proxy, le front end et l'API, les requêtes à la BDD sont toujours aussi longues. En effet, quelque soit le nombre de replicas, il n'y en aura toujours qu'une seule à la fois pour travailler qur une requête.  
 >2. Est-ce qu'il y des choses que vous pouvez mettre en place au niveau de Docker Swarm (outre les réplicas) pour améliorer les performances ? (Hints: `healthchecks`(pour l'api) et `placement constraint` (pour la database))  
