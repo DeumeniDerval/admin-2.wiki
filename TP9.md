@@ -77,10 +77,10 @@ Grace à la commande `time wget -r`, on remarque que le chargement de l'HTML est
 <img width="1514" height="595" alt="Capture d'écran 2025-08-27 105317" src="https://github.com/user-attachments/assets/45482cb4-862d-4d0a-81b3-aee65959ba00" />
 
 On peut trouver plusieurs limites à ce type d'infrastructure :  
-- Base de données comme point unique de défaillance : la BDD n'a qu'une seule replica, si elle tombe plus rien ne marche
+- Base de données comme point unique de défaillance : la BDD n'a qu'une seule replica, si elle tombe plus rien ne marche  
 Solution : Mettre en place une réplication MariaDB/MySQL (master/replica ou cluster Galera).  
 
-- Le deploiement de la stack est dépendant de Docker Hub
+- Le deploiement de la stack est dépendant de Docker Hub  
 Solution : Héberger un registry privé
 
 #### Questions 
