@@ -19,7 +19,7 @@ Un reverse proxy sert de point d'entrée à l'infrastructure et d'intérmédiair
 
 - Documentez l'adaptation du service afin de le faire tourner sur Swarm.  
  
-On remplace d'abord les directives build par des directives images, pointant vers des images prébuildées et uploadées sur Docker Hub (on peut s'aider d'un `build_push.sh`). On spécifie combien de réplicas on veut par service. Enfin, on spécifie un allias pour le réseau, car il n'est plus possible de nommer les conteneurs. Voici le résultat :  
+On remplace d'abord les directives `build` par des directives `image`, pointant vers des images prébuildées et uploadées sur Docker Hub (on peut s'aider d'un `build_push.sh`). On spécifie combien de réplicas on veut par service. Enfin, on spécifie un allias pour le réseau, car il n'est plus possible de nommer les conteneurs. Voici le résultat :  
 
 ```
 version: "3.9"
